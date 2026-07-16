@@ -7,33 +7,33 @@ import Comments from "../components/trmplate/index/comments/comments";
 import Shape from "../components/trmplate/index/shape/Shape";
 
 export const metadata = {
-  title: "درباره ما | شرکت تیوان",
+  title: "About Us | Tivan Company",
   description:
-    "شرکت تیوان با تیمی متخصص در طراحی سایت، سئو و برنامه‌نویسی اختصاصی، همراه برندهای ایرانی و بین‌المللی برای رشد دیجیتال و افزایش فروش.",
+    "Tivan Company, with a team of experts in web design, SEO, and custom programming, partners with Iranian and international brands to drive digital growth and increase sales.",
   keywords: [
-    "درباره تیوان",
-    "شرکت تیوان",
-    "تیم تیوان",
-    "طراحی سایت",
-    "برنامه نویسی",
-    "سئو",
-    "دیجیتال مارکتینگ",
-    "تجربه تیوان",
-    "برند سازی دیجیتال"
+    "About Tivan",
+    "Tivan Company",
+    "Tivan Team",
+    "Web Design",
+    "Programming",
+    "SEO",
+    "Digital Marketing",
+    "Tivan Experience",
+    "Digital Branding"
   ],
 };
 
-
 export default function AboutUs() {
   return (
-    <section className="font-yekan-bakh">
-    <Shape/>
-    <Navbar/>
-    <AboutHeader/>
-    <AboutBoxes/>
-    <AboutCounter/>
-    <Comments/>
-    <Footer/>
+    // حذف کلاس font-yekan-bakh برای استفاده از فونت پیش‌فرض انگلیسی
+    <section className="overflow-x-hidden">
+      <Shape />
+      <Navbar />
+      <AboutHeader />
+      <AboutBoxes />
+      <AboutCounter />
+      <Comments />
+      <Footer />
     </section>
   );
 }

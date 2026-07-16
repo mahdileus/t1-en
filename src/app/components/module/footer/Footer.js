@@ -12,26 +12,25 @@ import {
 import ScrollTopButton from "@/app/components/module/footer/ScrollTopButton";
 
 const quickLinks = [
-  { title: "صفحه نخست", href: "/" },
-  { title: "نمونه کارها", href: "/portfolios" },
-  { title: "مقالات", href: "/posts" },
-  { title: "درباره ما", href: "/about-us" },
+  { title: "Home", href: "/" },
+  { title: "Portfolio", href: "/portfolios" },
+  { title: "Articles", href: "/posts" },
+  { title: "About Us", href: "/about-us" },
 ];
-
 
 export default function Footer({ posts = [] }) {
   return (
-    <footer className="mt-24 overflow-hidden bg-gray-50 pb-10 pt-20 font-yekan-bakh">
+    <footer className="mt-24 overflow-hidden bg-gray-50 pb-10 pt-20">
       <div className="container flex flex-col items-start justify-between gap-8 border-b border-b-gray-200 pb-8 md:flex-row md:items-center">
-        <div className="flex w-full flex-col items-center justify-center gap-5 text-center md:w-[38%] md:flex-row md:text-right">
-          <div className="shrink-0" aria-label="لوگوی تیوان">
+        <div className="flex w-full flex-col items-center justify-center gap-5 text-center md:w-[38%] md:flex-row md:text-left">
+          <div className="shrink-0" aria-label="Tivan Logo">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="110.25"
               height="110.312"
               viewBox="0 0 52.25 59.312"
               role="img"
-              aria-label="تیوان"
+              aria-label="Tivan"
             >
               <g id="logo" transform="translate(-742.691 -73.077)">
                 <path
@@ -52,59 +51,49 @@ export default function Footer({ posts = [] }) {
             </svg>
           </div>
 
-          <p className="text-justify text-xs font-semibold leading-7 text-primary">
-            با پیشرفت روزافزون تکنولوژی و اهمیت حضور آنلاین برای کسب‌وکارها،
-            طراحی سایت به یکی از ابزارهای اصلی فروش و تبلیغات تبدیل شده است.
-            طراحی سایت تیوان با توجه به نیاز کسب‌وکارها، خدمات طراحی سایت آماده
-            و اختصاصی ارائه می‌دهد و مدیریت سایت را به صورت کامل آموزش می‌دهد.
+          <p className="text-left text-xs font-semibold leading-7 text-primary">
+            With the rapid advancement of technology and the importance of an online presence for businesses, 
+            website design has become one of the main tools for sales and marketing. 
+            Tivan Website Design, considering the needs of businesses, offers ready-made and 
+            custom website design services and provides full training for site management.
           </p>
         </div>
 
         <div className="flex w-full flex-col items-center justify-center gap-5 sm:flex-row md:w-auto">
           <div className="flex items-start gap-3">
             <span className="rounded-full bg-gradient-to-b from-[#26417b] to-white p-3.5">
-              <FaWhatsapp
-                size={28}
-                className="text-white"
-                aria-hidden="true"
-              />
+              <FaWhatsapp size={28} className="text-white" aria-hidden="true" />
             </span>
 
-            <div className="flex flex-col items-start justify-center text-right">
-              <p className="text-lg font-medium text-primary">
-                پشتیبانی واتساپ:
-              </p>
+            <div className="flex flex-col items-start justify-center text-left">
+              <p className="text-lg font-medium text-primary">WhatsApp Support:</p>
               <a
                 href="https://wa.me/989125673763"
                 className="text-2xl font-bold text-primary transition-colors hover:text-secondery"
               >
-                09125673763
+                +98 912 567 3763
               </a>
             </div>
           </div>
 
-          <div className="flex items-start gap-3 sm:border-r sm:border-r-gray-300 sm:pr-5">
+          <div className="flex items-start gap-3 sm:border-l sm:border-l-gray-300 sm:pl-5">
             <span className="rounded-full bg-gradient-to-b from-[#26417b] to-white p-3.5">
-              <BiPhoneCall
-                size={28}
-                className="text-white"
-                aria-hidden="true"
-              />
+              <BiPhoneCall size={28} className="text-white" aria-hidden="true" />
             </span>
 
-            <div className="flex flex-col items-start justify-center text-right">
-              <p className="text-lg font-medium text-primary">شماره تماس:</p>
+            <div className="flex flex-col items-start justify-center text-left">
+              <p className="text-lg font-medium text-primary">Contact Number:</p>
               <a
                 href="tel:02186097738"
                 className="text-2xl font-bold text-primary transition-colors hover:text-secondery"
               >
-                02186097738
+                021 8609 7738
               </a>
               <a
                 href="tel:09125673763"
                 className="text-2xl font-bold text-primary transition-colors hover:text-secondery"
               >
-                09125673763
+                +98 912 567 3763
               </a>
             </div>
           </div>
@@ -112,8 +101,8 @@ export default function Footer({ posts = [] }) {
       </div>
 
       <div className="container mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-4">
-          <h3 className="text-base font-bold text-primary">آخرین مقالات</h3>
+        <div className="space-y-4 text-left">
+          <h3 className="text-base font-bold text-primary">Latest Articles</h3>
 
           <ul className="space-y-3 text-sm text-gray-600">
             {posts.map((post) => (
@@ -129,16 +118,12 @@ export default function Footer({ posts = [] }) {
           </ul>
         </div>
 
-
-        <nav className="space-y-4 text-center md:text-right" aria-label="دسترسی سریع">
-          <h3 className="text-xl font-bold text-primary">دسترسی سریع</h3>
+        <nav className="space-y-4 text-center md:text-left" aria-label="Quick Access">
+          <h3 className="text-xl font-bold text-primary">Quick Access</h3>
           <ul className="space-y-3 text-base text-gray-700">
             {quickLinks.map(({ title, href }) => (
               <li key={href}>
-                <Link
-                  href={href}
-                  className="transition-colors hover:text-secondery"
-                >
+                <Link href={href} className="transition-colors hover:text-secondery">
                   {title}
                 </Link>
               </li>
@@ -146,8 +131,8 @@ export default function Footer({ posts = [] }) {
           </ul>
         </nav>
 
-        <div className="space-y-4 text-center md:text-right">
-          <h3 className="text-xl font-bold text-primary">تماس با ما</h3>
+        <div className="space-y-4 text-center md:text-left">
+          <h3 className="text-xl font-bold text-primary">Contact Us</h3>
 
           <div className="space-y-3 text-base text-gray-700">
             <a
@@ -155,12 +140,12 @@ export default function Footer({ posts = [] }) {
               className="inline-flex items-center justify-center gap-2 transition-colors hover:text-secondery md:justify-start"
             >
               <PiPhone size={24} className="text-third" aria-hidden="true" />
-              09125673763
+              +98 912 567 3763
             </a>
 
             <p className="flex items-center justify-center gap-2 md:justify-start">
               <PiClock size={24} className="text-third" aria-hidden="true" />
-              ساعت کاری از ۸ صبح تا ۱۰ شب
+              Working Hours: 8 AM - 10 PM
             </p>
           </div>
 
@@ -169,7 +154,7 @@ export default function Footer({ posts = [] }) {
               href="https://www.instagram.com/t1w.ir/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="اینستاگرام تیوان"
+              aria-label="Tivan Instagram"
               className="transition-colors hover:text-[#3F72AF]"
             >
               <PiInstagramLogo size={24} aria-hidden="true" />
@@ -179,7 +164,7 @@ export default function Footer({ posts = [] }) {
               href="https://t.me/09125673763"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="تلگرام تیوان"
+              aria-label="Tivan Telegram"
               className="transition-colors hover:text-[#3F72AF]"
             >
               <PiTelegramLogo size={24} aria-hidden="true" />
@@ -187,7 +172,7 @@ export default function Footer({ posts = [] }) {
 
             <a
               href="#"
-              aria-label="یوتیوب تیوان"
+              aria-label="Tivan YouTube"
               className="transition-colors hover:text-[#3F72AF]"
             >
               <PiYoutubeLogo size={24} aria-hidden="true" />
@@ -197,9 +182,9 @@ export default function Footer({ posts = [] }) {
       </div>
 
       <div className="container flex w-full items-center p-0">
-        <div className="mt-8 flex w-full items-center justify-between rounded-r-full bg-secondery p-5 text-sm text-white md:text-base">
-          <p>کلیه حقوق این سایت متعلق به تیوان است.</p>
-          <p className="hidden md:inline-block">شرکت آرین تجارت تیوان</p>
+        <div className="mt-8 flex w-full items-center justify-between rounded-l-full bg-secondery p-5 text-sm text-white md:text-base">
+          <p>© All rights reserved for Tivan.</p>
+          <p className="hidden md:inline-block">Arian Tejarat Tivan Company</p>
         </div>
 
         <ScrollTopButton />

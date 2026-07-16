@@ -1,111 +1,73 @@
-"use client"
+"use client";
 
-import { FaMapPin } from "react-icons/fa";
-import { IoMdCall, IoMdMail } from "react-icons/io";
-import { PiTelegramLogo, PiInstagramLogo, PiYoutubeLogo } from "react-icons/pi"
+import { FaMapPin, FaRegEnvelope, FaPhoneAlt } from "react-icons/fa";
+import { PiTelegramLogo, PiInstagramLogo, PiYoutubeLogo, PiEnvelopeSimpleLight } from "react-icons/pi";
 
-const MapBox = () => {
+const ContactInfo = () => {
   return (
-    <div className="container py-15 mt-16 font-yekan-bakh">
-      <div className="border border-third rounded-2xl">
-        <div className="py-10 text-center font-yekan-bakh text-white font-bold text-3xl text-cream bg-third rounded-t-2xl">
-          <h2>تماس با ما</h2>
+    <section className="container mx-auto py-20 px-4 md:px-6">
+      <div className="mx-auto max-w-6xl">
+        {/* Header Section */}
+        <div className="mb-16 text-center">
+          <h2 className="text-4xl font-extrabold text-primary mb-4">Get in Touch</h2>
+          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+            We’d love to hear from you. Whether you have a project in mind or just want to learn more about our services, our team is ready to assist you.
+          </p>
         </div>
 
-        {/* responsive layout */}
-        <div className="flex flex-col lg:flex-row justify-between">
-          {/* فرم تماس */}
-          <div className="p-6 lg:p-10 w-full lg:w-[30%]">
-            <h2 className="font-dana font-medium text-xl text-primary text-center py-2">
-              منتطر پیام های شما هستیم
-            </h2>
-            <form className="space-y-4">
-              <input
-                type="text"
-                placeholder="نام و نام خانوادگی"
-                className="w-full border border-gray-300 rounded-lg px-4 py-2 bg-white/70 backdrop-blur-sm focus:outline-none focus:border-[#3F72AF]"
-              />
-              <input
-                type="text"
-                placeholder="ایمیل"
-                className="w-full border border-gray-300 rounded-lg px-4 py-2 bg-white/70 backdrop-blur-sm focus:outline-none focus:border-[#3F72AF]"
-              />
-              <textarea
-                placeholder="پیام شما"
-                rows={4}
-                className="w-full border border-gray-300 rounded-lg px-4 py-2 bg-white/70 backdrop-blur-sm focus:outline-none focus:border-[#3F72AF]"
-              />
-              <button
-                type="submit"
-                className="w-full bg-primary text-white py-2 cursor-pointer rounded-lg hover:bg-secondery transition duration-200"
-              >
-                ارسال
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          {/* Contact Form */}
+          <div className="lg:col-span-7 bg-white p-8 md:p-10 rounded-3xl border border-gray-100 shadow-xl shadow-gray-100/50">
+            <form className="space-y-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <input type="text" placeholder="Full Name" className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/20 transition" />
+                <input type="email" placeholder="Email Address" className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/20 transition" />
+              </div>
+              <input type="text" placeholder="Subject" className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/20 transition" />
+              <textarea placeholder="Your Message" rows={5} className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/20 transition"></textarea>
+              <button type="submit" className="w-full bg-primary text-white py-4 rounded-xl font-bold hover:bg-secondery transition duration-300 shadow-lg shadow-primary/20">
+                Send Message
               </button>
             </form>
-            <div className="flex gap-4 mt-5 text-2xl justify-center text-[#112D4E]">
-              <PiInstagramLogo className="hover:text-[#3F72AF] cursor-pointer" />
-              <PiTelegramLogo className="hover:text-[#3F72AF] cursor-pointer" />
-              <PiYoutubeLogo className="hover:text-[#3F72AF] cursor-pointer" />
-            </div>
           </div>
 
-          {/* اطلاعات تماس */}
-          <div className="p-6 lg:p-10 w-full lg:w-[30%]">
-            <h2 className=" font-medium text-xl text-primary text-center py-2">
-              باما در ارتباط باشید.
-            </h2>
-            <p className="text-center mb-4">
-              لطفا پییشنهادات و انتقادات خودرا با ما درمیان بگزارید.
-            </p>
-
-            <div className="flex flex-col gap-8">
-              {/* آدرس */}
-              <div className="flex items-start gap-3 mt-6">
-                <FaMapPin className="text-secondery w-6 h-6 mt-1" />
-                <div>
-                  <p className="font-bold text-primary text-lg">آدرس :</p>
-                  <p className="text-gray-700 text-base leading-6">
-                    تهران - خیابان ولیعصر - نبش طالفانی - مجتمع تجاری اداری نور - طبفه سوم - واحد 11050
-                  </p>
+          {/* Contact Details & Social */}
+          <div className="lg:col-span-5 space-y-8">
+            <div className="bg-primary text-white p-10 rounded-3xl h-full flex flex-col justify-between">
+              <div>
+                <h3 className="text-2xl font-bold mb-8">Contact Information</h3>
+                <div className="space-y-6">
+                  <div className="flex items-start gap-4">
+                    <FaMapPin className="text-secondery text-xl mt-1 shrink-0" />
+                    <p className="leading-relaxed text-gray-200">Noor Tower, 3rd Floor, Unit 1105, Vali-e-Asr St, Tehran, Iran.</p>
+                  </div>
+                  <div className="flex items-center gap-4">
+                    <FaPhoneAlt className="text-secondery text-xl shrink-0" />
+                    <p className="text-gray-200">+98 912 345 6789</p>
+                  </div>
+                  <div className="flex items-center gap-4">
+                    <FaRegEnvelope className="text-secondery text-xl shrink-0" />
+                    <p className="text-gray-200">info@tivan-company.com</p>
+                  </div>
                 </div>
               </div>
 
-              {/* شماره تماس */}
-              <div className="flex items-start gap-3">
-                <IoMdCall className="text-secondery w-6 h-6 mt-1" />
-                <div>
-                  <p className="font-bold text-primary text-lg">شماره تماس :</p>
-                  <p className="text-gray-700 text-base">09123456789</p>
-                </div>
-              </div>
-
-              {/* ایمیل */}
-              <div className="flex items-start gap-3">
-                <IoMdMail className="text-secondery w-6 h-6 mt-1" />
-                <div>
-                  <p className="font-bold text-primary text-lg">ایمیل :</p>
-                  <p className="text-gray-700 text-base">t1w@gmail.com</p>
+              {/* Socials */}
+              <div className="mt-12">
+                <p className="text-sm text-gray-300 mb-4 uppercase tracking-widest">Connect with us</p>
+                <div className="flex gap-5 text-3xl">
+                  <PiInstagramLogo className="hover:text-secondery cursor-pointer transition" />
+                  <PiTelegramLogo className="hover:text-secondery cursor-pointer transition" />
+                  <PiYoutubeLogo className="hover:text-secondery cursor-pointer transition" />
                 </div>
               </div>
             </div>
-          </div>
-
-          {/* نقشه */}
-          <div className="p-6 lg:p-10 w-full lg:w-[40%]">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1362.1670171289556!2d51.404116554169576!3d35.70660252149603!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f8e011237847dcd%3A0xcfed7552490962f5!2sNoor-e%20Tehran%20Shopping%20Center!5e0!3m2!1sen!2sus!4v1754731963843!5m2!1sen!2sus"
-              width="100%"
-              height="100%"
-              className="rounded-lg min-h-[300px]"
-              allowFullScreen=""
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            ></iframe>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
-export default MapBox;
+export default ContactInfo;

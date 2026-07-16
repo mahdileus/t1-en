@@ -1,68 +1,69 @@
 const features = [
   {
-    feature: "سرعت و عملکرد",
-    wordpress: "ممکن است با پلاگین‌ها کند شود",
-    custom: "بهینه، سریع و کاملاً سفارشی",
+    feature: "Speed & Performance",
+    wordpress: "May slow down with plugins",
+    custom: "Optimized, fast, and fully custom",
   },
   {
-    feature: "امنیت",
-    wordpress: "وابسته به قالب، افزونه‌ها و بروزرسانی‌ها",
-    custom: "امنیت بالاتر با پیاده‌سازی استاندارد",
+    feature: "Security",
+    wordpress: "Dependent on theme, plugins, and updates",
+    custom: "Higher security through standard implementation",
   },
   {
-    feature: "سئو و بهینه‌سازی",
-    wordpress: "نیازمند افزونه و تنظیمات دستی",
-    custom: "بهینه‌شده از ابتدا برای موتورهای جستجو",
+    feature: "SEO & Optimization",
+    wordpress: "Requires plugins and manual adjustments",
+    custom: "Optimized from the start for search engines",
   },
   {
-    feature: "انعطاف‌پذیری",
-    wordpress: "محدود به قالب و پلاگین‌ها",
-    custom: "طراحی کامل مطابق نیاز کسب‌وکار",
+    feature: "Flexibility",
+    wordpress: "Limited to themes and plugins",
+    custom: "Designed entirely according to business needs",
   },
   {
-    feature: "قابلیت توسعه",
-    wordpress: "محدود به ساختار وردپرس",
-    custom: "قابل توسعه و ارتقا در آینده",
+    feature: "Scalability",
+    wordpress: "Limited by WordPress structure",
+    custom: "Scalable and upgradeable in the future",
   },
   {
-    feature: "هزینه",
-    wordpress: "ارزان‌تر در شروع پروژه",
-    custom: "سرمایه‌گذاری بلندمدت و ارزشمند",
+    feature: "Cost",
+    wordpress: "Cheaper at project start",
+    custom: "Long-term and valuable investment",
   },
   {
-    feature: "منحصر به فرد بودن",
-    wordpress: "احتمال شباهت به سایت‌های دیگر",
-    custom: "کاملاً اختصاصی و متفاوت",
+    feature: "Uniqueness",
+    wordpress: "Potential similarity to other sites",
+    custom: "Completely custom and distinct",
   },
 ];
 
 export default function ComparisonTable() {
   return (
-    <section className="w-full py-16 font-yekan-bakh md:py-20">
+    <section className="w-full py-16 md:py-20">
       <div className="container">
         <div className="mb-10 text-center">
           <span className="mb-3 inline-flex rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
-            مقایسه
+            Comparison
           </span>
 
           <h2 className="mx-auto max-w-3xl text-2xl font-extrabold leading-[1.7] text-primary md:text-3xl">
-            مقایسه طراحی وبسایت با وردپرس و برنامه‌نویسی اختصاصی
+            Comparing WordPress vs. Custom Programming for Website Development
           </h2>
         </div>
 
         <div className="overflow-hidden rounded-[2rem] border border-gray-100 bg-white shadow-lg shadow-gray-200/70">
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[760px] border-collapse text-right">
+            {/* Table is now LTR by default due to Tailwind's directionality settings */}
+            <table className="w-full min-w-[760px] border-collapse text-left"> 
               <thead>
                 <tr className="bg-secondery text-center text-white">
                   <th className="w-1/4 px-5 py-5 text-sm font-bold md:text-base">
-                    ویژگی
+                    Feature
                   </th>
                   <th className="w-1/3 px-5 py-5 text-sm font-bold md:text-base">
-                    وردپرس
+                    WordPress
                   </th>
                   <th className="w-1/3 px-5 py-5 text-sm font-bold md:text-base">
-                    برنامه‌نویسی اختصاصی
+                    Custom Programming
                   </th>
                 </tr>
               </thead>

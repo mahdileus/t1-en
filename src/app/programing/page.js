@@ -9,82 +9,83 @@ import Portfolio from "../components/trmplate/programming/Portfolio";
 import FAQAccordion from "../components/module/shared/FAQAccordion";
 
 export const metadata = {
-  title: "برنامه‌نویسی اختصاصی وب و اپلیکیشن | شرکت تیوان",
+  title: "Custom Web & App Development | Tivan Company",
   description:
-    "توسعه وب و اپلیکیشن‌های اختصاصی با تیوان. برنامه‌نویسی با Next.js، Node.js، Laravel، React و APIهای حرفه‌ای برای پروژه‌های سازمانی و استارتاپی.",
+    "Custom web and app development with Tivan. Programming with Next.js, Node.js, Laravel, React, and professional APIs for enterprise and startup projects.",
   keywords: [
-    "برنامه نویسی اختصاصی",
-    "توسعه وب",
-    "توسعه اپلیکیشن",
+    "Custom Programming",
+    "Web Development",
+    "App Development",
     "Next.js",
     "React",
     "Node.js",
     "Laravel",
-    "API نویسی",
-    "طراحی سیستم اختصاصی",
-    "تیوان"
+    "API Development",
+    "Custom System Design",
+    "Tivan"
   ],
 };
+
 const faqs = [
   {
-    question: "چرا باید وبسایت خود را با برنامه‌نویسی اختصاصی توسعه دهیم؟",
+    question: "Why should we develop our website with custom programming?",
     answer:
-      "طراحی وبسایت اختصاصی با برنامه‌نویسی وب امکان ایجاد سایت کاملاً سفارشی، امن و سریع را فراهم می‌کند. برخلاف قالب‌های آماده، وبسایت اختصاصی برای نیازهای کسب‌وکار شما بهینه‌سازی شده و قابلیت توسعه و افزودن امکانات پیشرفته را دارد. همچنین این نوع طراحی وبسایت برای سئو سایت و جذب ترافیک ارگانیک بسیار مناسب است.",
+      "Custom web development allows for creating a fully tailored, secure, and fast website. Unlike pre-built templates, a custom website is optimized for your specific business needs and can be scaled with advanced features. It is also highly effective for SEO and organic traffic acquisition.",
   },
   {
-    question: "چه زبان‌ها و فریم‌ورک‌هایی برای توسعه وبسایت اختصاصی مناسب هستند؟",
+    question: "Which languages and frameworks are suitable for custom web development?",
     answer:
-      "بسته به نوع پروژه و نیاز کسب‌وکار، زبان‌ها و فریم‌ورک‌هایی مانند Next.js، Laravel، PHP و MERN Stack کاربرد دارند. این تکنولوژی‌ها امکان طراحی وبسایت سریع، مدرن، ریسپانسیو و بهینه برای موتورهای جستجو را فراهم می‌کنند.",
+      "Depending on the project type and business requirements, languages and frameworks such as Next.js, Laravel, PHP, and the MERN stack are used. These technologies enable the design of fast, modern, responsive, and SEO-optimized websites.",
   },
   {
-    question: "آیا برنامه‌نویسی وب می‌تواند سرعت و عملکرد سایت را بهبود دهد؟",
+    question: "Can web programming improve site speed and performance?",
     answer:
-      "بله. توسعه وبسایت اختصاصی با استفاده از زبان‌ها و تکنولوژی‌های حرفه‌ای باعث می‌شود وبسایت شما سریع‌تر بارگذاری شود، عملکرد بالاتری داشته باشد و تجربه کاربری بهتری ارائه کند. این موضوع مستقیماً بر سئو سایت و رتبه‌بندی گوگل تاثیر می‌گذارد.",
+      "Yes. Custom development using professional languages and technologies ensures your website loads faster, performs better, and provides a superior user experience. This directly impacts SEO and Google rankings.",
   },
   {
-    question: "کدام زبان برنامه‌نویسی برای کسب‌وکار فروشگاهی مناسب است؟",
+    question: "Which programming language is suitable for e-commerce businesses?",
     answer:
-      "برای سایت‌های فروشگاهی، استفاده از Next.js یا PHP همراه با بانک اطلاعاتی پایدار توصیه می‌شود. این تکنولوژی‌ها قابلیت مدیریت محصولات، سبد خرید، پرداخت آنلاین و بهینه‌سازی سئو را دارند و تجربه کاربری بی‌نظیری ارائه می‌کنند.",
+      "For e-commerce sites, we recommend using Next.js or PHP combined with stable databases. These technologies provide robust product management, shopping carts, online payment integration, and SEO optimization to deliver an exceptional user experience.",
   },
   {
-    question: "چگونه یک وبسایت اختصاصی می‌تواند سئو سایت را تقویت کند؟",
+    question: "How can a custom website boost SEO?",
     answer:
-      "وبسایت اختصاصی این امکان را می‌دهد که هر صفحه با بهترین روش‌های سئو بهینه‌سازی شود، سرعت بارگذاری بالا داشته باشد، ساختار لینک‌ها استاندارد باشد و محتوای مناسب با کلمات کلیدی کسب‌وکار تولید شود. این ویژگی‌ها باعث افزایش رتبه سایت در نتایج جستجوی گوگل می‌شوند.",
+      "A custom website allows every page to be optimized with SEO best practices, ensures high loading speeds, uses standard URL structures, and features content tailored to your business keywords. These factors significantly improve search engine rankings.",
   },
   {
-    question: "چه کسب‌وکارهایی بیشتر به طراحی وبسایت اختصاصی نیاز دارند؟",
+    question: "Which businesses need custom web development the most?",
     answer:
-      "شرکت‌ها و استارتاپ‌هایی که نیاز به وبسایت حرفه‌ای، امن و با قابلیت توسعه دارند، مانند وبسایت‌های شرکتی، فروشگاهی، پلتفرم‌های آنلاین و اپلیکیشن‌های تحت وب، بیشترین بهره را از طراحی وبسایت اختصاصی می‌برند.",
+      "Companies and startups requiring professional, secure, and scalable websites—such as corporate sites, e-commerce stores, online platforms, and web applications—benefit most from custom development.",
   },
   {
-    question: "هزینه و زمان توسعه وبسایت اختصاصی چقدر است؟",
+    question: "What is the cost and development time for a custom website?",
     answer:
-      "هزینه طراحی وبسایت اختصاصی نسبت به استفاده از قالب آماده بیشتر است، اما ارزش آن در طولانی‌مدت بسیار بالاست. زمان توسعه بسته به پیچیدگی پروژه متفاوت است، اما وبسایت اختصاصی تضمین می‌کند که تمامی نیازهای کسب‌وکار شما با بهترین کیفیت و استانداردهای سئو برطرف شوند.",
+      "While the initial cost of custom web design is higher than using pre-built templates, it provides significant long-term value. Development time depends on project complexity, but custom development ensures all your business requirements are met with the highest quality and SEO standards.",
   },
 ];
 
+export default async function Page() {
+  // به‌روزرسانی دسته‌بندی به مقدار انگلیسی که در دیتابیس تنظیم شده است
+  const projects = await ProjectModel.find({ category: "Programming" })
+    .sort({ createdAt: -1 })
+    .limit(8);
 
-export default async function page() {
-const projects = await ProjectModel.find({ category: "برنامه نویسی" })
-  .sort({ createdAt: -1 })
-  .limit(8);
-
-    return (
-        <>
-            <Shape />
-            <Navbar />
-            <ProgrammingHeader/>
-            <ComparisonTable/>
-            <TechUseCases/>
-            <Portfolio projects={JSON.parse(JSON.stringify(projects))} />
-                  <FAQAccordion
-                    faqs={faqs}
-                    title="سوالات متداول سئو"
-                    badge="FAQ"
-                    image="/images/FAQ.png"
-                    imageAlt="سوالات متداول خدمات سئو"
-                  />
-            <Footer />
-        </>
-    )
+  return (
+    <div className="overflow-x-hidden">
+      <Shape />
+      <Navbar />
+      <ProgrammingHeader />
+      <ComparisonTable />
+      <TechUseCases />
+      <Portfolio projects={JSON.parse(JSON.stringify(projects))} />
+      <FAQAccordion
+        faqs={faqs}
+        title="Frequently Asked Programming Questions"
+        badge="FAQ"
+        image="/images/FAQ.png"
+        imageAlt="Frequently Asked Questions about Programming Services"
+      />
+      <Footer />
+    </div>
+  )
 }

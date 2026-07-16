@@ -4,29 +4,28 @@ import MapBox from "../components/trmplate/contact-us/MapBox";
 import Shape from "../components/trmplate/index/shape/Shape";
 
 export const metadata = {
-  title: "تماس با ما | شرکت تیوان",
+  title: "Contact Us | Tivan Company",
   description:
-    "برای مشاوره طراحی سایت، سئو یا برنامه‌نویسی اختصاصی با تیم تیوان تماس بگیرید. ارتباط مستقیم با کارشناسان فنی و بازاریابی دیجیتال.",
+    "Contact the Tivan team for consultations on website design, SEO, or custom programming. Get in touch directly with our technical and digital marketing experts.",
   keywords: [
-    "تماس با تیوان",
-    "مشاوره طراحی سایت",
-    "درخواست پروژه",
-    "پشتیبانی سایت",
-    "مشاوره سئو",
-    "ارتباط با شرکت تیوان",
-    "تیوان"
+    "Contact Tivan",
+    "Website Design Consultation",
+    "Project Request",
+    "Website Support",
+    "SEO Consultation",
+    "Connect with Tivan Company",
+    "Tivan"
   ],
 };
 
-const ContactUs =  () => {
-
+const ContactUs = () => {
   return (
-    <>
-    <Shape/>
-    <Navbar/>
-    <MapBox/>
-    <Footer/>
-    </>
+    <div className="overflow-x-hidden">
+      <Shape />
+      <Navbar />
+      <MapBox />
+      <Footer />
+    </div>
   );
 };
 

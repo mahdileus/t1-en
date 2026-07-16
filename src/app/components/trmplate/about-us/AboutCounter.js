@@ -11,27 +11,27 @@ const stats = [
   {
     Icon: TbWorldWww,
     end: 100,
-    label: "وبسایت اختصاصی",
+    label: "Custom Websites", // ترجمه شده
   },
   {
     Icon: FaNodeJs,
     end: 50,
-    label: "برنامه نویسی",
+    label: "Programming", // ترجمه شده
   },
   {
     Icon: TbSeo,
     end: 100,
-    label: "سئو",
+    label: "SEO", // ترجمه شده
   },
   {
     Icon: PiChartLineUpLight,
     end: 60,
-    label: "همکاری در فروش",
+    label: "Sales Partnerships", // ترجمه شده
   },
   {
     Icon: RiCustomerService2Fill,
     end: 60,
-    label: "رضایت مشتری",
+    label: "Client Satisfaction", // ترجمه شده
   },
 ];
 
@@ -42,7 +42,7 @@ export default function AboutCounter() {
   });
 
   return (
-    <section className="w-full py-16 font-yekan-bakh">
+    <section className="w-full py-16"> {/* حذف font-yekan-bakh */}
       <div
         className="mt-10 h-[200px] bg-[#fff3f0]"
         style={{
@@ -70,6 +70,7 @@ export default function AboutCounter() {
                 <span>+</span>
               </div>
 
+              {/* تراز متن به صورت پیش‌فرض مرکز است که برای LTR مناسب است */}
               <h3 className="text-sm font-semibold leading-7 text-gray-600 sm:text-base">
                 {label}
               </h3>

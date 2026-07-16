@@ -1,70 +1,70 @@
 import Footer from "../components/module/footer/Footer";
 import Navbar from "../components/module/navbar/Navbar";
 import Shape from "../components/trmplate/index/shape/Shape";
-import ProjectModel from "@/models/Project"
+import ProjectModel from "@/models/Project";
 import WebHeader from "../components/trmplate/web-design/webHeader";
 import Services from "../components/trmplate/web-design/Services";
 import Portfolio from "../components/trmplate/web-design/Portfolio";
 import Process from "../components/trmplate/web-design/process";
 import FAQAccordion from "../components/module/shared/FAQAccordion";
 
-
 export const metadata = {
-  title: "طراحی سایت اختصاصی و حرفه‌ای | شرکت تیوان",
+  title: "Custom & Professional Web Design | Tivan Company",
   description:
-    "طراحی وبسایت اختصاصی، مدرن و واکنش‌گرا با تیوان. طراحی سایت شرکتی، فروشگاهی و شخصی با جدیدترین تکنولوژی‌های وب و تجربه کاربری قوی.",
+    "Custom, modern, and responsive web design with Tivan. Corporate, e-commerce, and personal website design using the latest web technologies and strong user experience.",
   keywords: [
-    "طراحی سایت اختصاصی",
-    "طراحی وبسایت شرکتی",
-    "طراحی سایت فروشگاهی",
-    "طراحی سایت حرفه‌ای",
-    "واکنش‌گرا",
+    "Custom Web Design",
+    "Corporate Website Design",
+    "E-commerce Website Design",
+    "Professional Web Design",
+    "Responsive",
     "UI UX",
-    "وردپرس",
+    "WordPress",
     "Next.js",
     "React",
-    "تیوان"
+    "Tivan",
   ],
 };
+
 const faqs = [
   {
-    question: "تفاوت طراحی سایت اختصاصی با استفاده از قالب آماده چیست؟",
-    answer: "طراحی وبسایت اختصاصی یعنی همه چیز از پایه متناسب با برند و نیاز شما ساخته می‌شود، در حالی که قالب‌های آماده محدودیت دارند و معمولا شبیه به صدها سایت دیگر هستند. سایت اختصاصی منحصر به فرد است و انعطاف بالاتری دارد.",
+    question: "What is the difference between custom web design and using ready-made templates?",
+    answer: "Custom web design means everything is built from scratch according to your brand and needs, whereas ready-made templates are limited and usually look like hundreds of other sites. A custom site is unique and offers higher flexibility.",
   },
   {
-    question: "چرا طراحی سایت اختصاصی برای سئو بهتر است؟",
-    answer: "وبسایت اختصاصی از ابتدا با استانداردهای سئو داخلی طراحی می‌شود. این یعنی کدها سبک‌ترند، سرعت سایت بالاتر است و ساختار صفحات برای موتورهای جستجو بهینه می‌شود. در نتیجه شانس شما برای کسب رتبه بهتر در گوگل افزایش پیدا می‌کند.",
+    question: "Why is custom web design better for SEO?",
+    answer: "A custom website is designed from scratch with on-page SEO standards. This means code is lighter, site speed is higher, and page structure is optimized for search engines, increasing your chances of ranking better on Google.",
   },
   {
-    question: "طراحی سایت اختصاصی چه مدت زمان می‌برد؟",
-    answer: "مدت زمان بستگی به امکانات و نوع سایت دارد، اما معمولا بین ۳ تا ۶ هفته طول می‌کشد. چون همه بخش‌ها از صفر طراحی و برنامه‌نویسی می‌شوند، کیفیت و نتیجه کار بسیار بالاتر از قالب‌های آماده خواهد بود.",
+    question: "How long does custom web design take?",
+    answer: "The timeframe depends on the features and type of site, but it usually takes between 3 to 6 weeks. Since all sections are designed and coded from scratch, the quality and results are much higher than ready-made templates.",
   },
   {
-    question: "آیا امکان توسعه و اضافه کردن امکانات جدید در سایت اختصاصی وجود دارد؟",
-    answer: "بله. یکی از بزرگ‌ترین مزایای طراحی سایت اختصاصی همین است که شما می‌توانید در آینده امکانات جدید مثل فروشگاه آنلاین، سیستم آموزشی یا بخش وبلاگ را به راحتی اضافه کنید.",
+    question: "Is it possible to develop and add new features to a custom site?",
+    answer: "Yes. One of the biggest advantages of custom web design is that you can easily add new features in the future, such as an online store, an educational system, or a blog section.",
   },
   {
-    question: "آیا سایت اختصاصی امنیت بیشتری نسبت به قالب آماده دارد؟",
-    answer: "بله. در طراحی اختصاصی، کدنویسی بر اساس نیاز شما و با رعایت اصول امنیتی انجام می‌شود. در حالی که قالب‌های آماده معمولا توسط هزاران نفر استفاده می‌شوند و به همین دلیل آسیب‌پذیری بیشتری دارند.",
+    question: "Is a custom site more secure than a ready-made template?",
+    answer: "Yes. In custom design, coding is done based on your requirements while adhering to security principles. Conversely, ready-made templates are usually used by thousands, making them more vulnerable.",
   },
   {
-    question: "آیا طراحی وبسایت اختصاصی هزینه بیشتری نسبت به قالب آماده دارد؟",
-    answer: "در ابتدا ممکن است هزینه طراحی سایت اختصاصی کمی بیشتر باشد، اما این هزینه یک سرمایه‌گذاری بلندمدت است. شما یک سایت منحصر به فرد، امن و مقیاس‌پذیر دارید که ارزش آن چندین برابر بیشتر از یک قالب آماده است.",
+    question: "Does custom web design cost more than ready-made templates?",
+    answer: "Initially, custom web design might cost a bit more, but it's a long-term investment. You get a unique, secure, and scalable site that is worth much more than a ready-made template.",
   },
   {
-    question: "آیا بعد از طراحی سایت اختصاصی نیاز به پشتیبانی دارم؟",
-    answer: "بله. هر وبسایتی برای به‌روز شدن، رفع مشکلات احتمالی و بهینه‌سازی سئو نیاز به پشتیبانی دارد. تیم تیوان بعد از طراحی، خدمات پشتیبانی و آموزش مدیریت سایت را به شما ارائه می‌دهد.",
+    question: "Do I need support after custom web design?",
+    answer: "Yes. Every website needs support for updates, troubleshooting, and SEO optimization. After design, the Tivan team provides support services and training on how to manage your site.",
   },
 ];
 
-
-export default async function page() {
-  const projects = await ProjectModel.find({ category: "طراحی وبسایت" })
+export default async function Page() {
+  // Ensure the category name matches your updated database values (e.g., "Web Design")
+  const projects = await ProjectModel.find({ category: "Web Design" })
     .sort({ createdAt: -1 })
     .limit(8);
 
   return (
-    <>
+    <div className="overflow-x-hidden">
       <Shape />
       <Navbar />
       <WebHeader />
@@ -74,12 +74,12 @@ export default async function page() {
 
       <FAQAccordion
         faqs={faqs}
-        title="سوالات متداول سئو"
+        title="Web Design FAQs"
         badge="FAQ"
         image="/images/FAQ.png"
-        imageAlt="سوالات متداول خدمات سئو"
+        imageAlt="Web Design Service FAQs"
       />
       <Footer />
-    </>
-  )
+    </div>
+  );
 }

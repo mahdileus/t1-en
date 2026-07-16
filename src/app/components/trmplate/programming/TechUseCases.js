@@ -5,51 +5,51 @@ const techs = [
     name: "Next.js",
     Icon: SiNextdotjs,
     iconColor: "text-gray-900",
-    description: "بهترین گزینه برای سایت‌های سریع، مدرن و SEO محور.",
-    businesses: ["شرکتی", "فروشگاهی", "پلتفرم آنلاین"],
+    description: "The best choice for fast, modern, and SEO-driven websites.",
+    businesses: ["Corporate", "E-commerce", "Online Platforms"],
     backDesc:
-      "Next.js یکی از بهترین فریم‌ورک‌ها برای طراحی وبسایت اختصاصی و توسعه وب مدرن است. این تکنولوژی باعث افزایش سرعت سایت، بهینه‌سازی برای موتورهای جستجو و ارائه تجربه کاربری عالی می‌شود. سایت‌های شرکتی، فروشگاهی و پلتفرم‌های آنلاین با Next.js می‌توانند عملکرد بالایی داشته باشند و قابلیت توسعه آسان در آینده را نیز دارند.",
+      "Next.js is one of the top frameworks for custom web design and modern development. It significantly increases site speed, optimizes for search engines, and provides an excellent user experience. Corporate sites, online stores, and digital platforms built with Next.js offer high performance and easy scalability for future growth.",
   },
   {
     name: "Laravel",
     Icon: SiLaravel,
     iconColor: "text-red-600",
-    description: "مناسب برای وبسایت‌های بزرگ و اپلیکیشن‌های با بک‌اند پیچیده.",
-    businesses: ["شرکتی", "سرویس‌های آنلاین", "پلتفرم‌های چندکاربره"],
+    description: "Suitable for large-scale websites and complex backend applications.",
+    businesses: ["Corporate", "Online Services", "Multi-user Platforms"],
     backDesc:
-      "Laravel فریم‌ورکی قدرتمند برای برنامه‌نویسی وب و طراحی وبسایت اختصاصی است. این تکنولوژی برای وبسایت‌های بزرگ، سرویس‌های آنلاین و پلتفرم‌های چندکاربره ایده‌آل است. با Laravel می‌توان سایت‌های امن، سریع و قابل توسعه ایجاد کرد که برای کسب‌وکارهای آنلاین و اپلیکیشن‌های پیچیده مناسب است.",
+      "Laravel is a powerful framework for web programming and custom web design. This technology is ideal for large websites, online services, and multi-user platforms. With Laravel, you can build secure, fast, and scalable websites perfectly tailored to complex business requirements and modern web applications.",
   },
   {
     name: "PHP",
     Icon: SiPhp,
     iconColor: "text-blue-600",
-    description: "راه‌حل انعطاف‌پذیر برای انواع وبسایت‌ها و فرم‌ها.",
-    businesses: ["فروشگاهی", "خبری", "شرکتی"],
+    description: "A flexible solution for a wide range of websites and forms.",
+    businesses: ["E-commerce", "News/Media", "Corporate"],
     backDesc:
-      "PHP یک زبان برنامه‌نویسی انعطاف‌پذیر و محبوب برای طراحی وبسایت اختصاصی و توسعه سایت است. این تکنولوژی مناسب کسب‌وکارهای فروشگاهی، خبری و شرکتی است و با قابلیت سفارشی‌سازی بالا می‌توان امکانات مورد نیاز هر وبسایت را پیاده‌سازی کرد. همچنین می‌توان سایت‌ها را بهینه‌سازی و برای سئو آماده نمود.",
+      "PHP is a flexible and popular programming language for custom web design and development. It is well-suited for e-commerce, news sites, and corporate businesses. With its high customizability, you can implement any necessary feature, optimize the site's performance, and ensure it is fully prepared for search engine optimization.",
   },
   {
     name: "MERN Stack",
     Icon: SiMongodb,
     iconColor: "text-green-600",
-    description: "ایده‌آل برای اپلیکیشن‌های وب مدرن و SPA.",
-    businesses: ["پلتفرم آنلاین", "اپلیکیشن تحت وب", "استارتاپ‌ها"],
+    description: "Ideal for modern web applications and SPAs.",
+    businesses: ["Online Platforms", "Web Apps", "Startups"],
     backDesc:
-      "MERN Stack شامل MongoDB، Express، React و Node.js است و برای توسعه اپلیکیشن‌های وب مدرن و SPA مناسب است. با این تکنولوژی می‌توان وبسایت‌های تعاملی، سریع و حرفه‌ای طراحی کرد که نیازهای کسب‌وکار آنلاین را به بهترین شکل پوشش می‌دهد. همچنین این تکنولوژی امکان طراحی وبسایت اختصاصی با قابلیت مقیاس‌پذیری بالا را فراهم می‌کند.",
+      "The MERN Stack, consisting of MongoDB, Express, React, and Node.js, is perfect for developing modern web applications and Single Page Applications (SPAs). It allows for the design of interactive, fast, and professional websites that meet all online business needs. This stack enables the creation of custom, highly scalable digital solutions.",
   },
 ];
 
 export default function TechUseCases() {
   return (
-    <section className="w-full py-16 font-yekan-bakh md:py-20">
+    <section className="w-full py-16 md:py-20">
       <div className="container">
         <div className="mb-10 text-center">
           <span className="mb-3 inline-flex rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
-            تکنولوژی‌ها
+            Technologies
           </span>
 
           <h2 className="mx-auto max-w-3xl text-2xl font-extrabold leading-[1.7] text-primary md:text-3xl">
-            تکنولوژی‌ها و کاربرد هر زبان برای کسب‌وکارها
+            Technologies & Use Cases for Your Business
           </h2>
         </div>
 
@@ -61,6 +61,7 @@ export default function TechUseCases() {
               className="group h-[360px] outline-none [perspective:1200px] sm:h-[380px]"
             >
               <div className="relative h-full w-full transition-transform duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)] group-focus:[transform:rotateY(180deg)]">
+                {/* Front Side */}
                 <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl border border-gray-100 bg-white p-5 text-center shadow-lg shadow-gray-200/60 [backface-visibility:hidden]">
                   <Icon className={`size-14 ${iconColor} md:size-16`} />
 
@@ -84,11 +85,13 @@ export default function TechUseCases() {
                   </div>
                 </div>
 
+                {/* Back Side */}
                 <div className="absolute inset-0 flex rotate-y-180 flex-col rounded-2xl bg-primary p-5 text-center text-white shadow-lg shadow-primary/20 [backface-visibility:hidden] [transform:rotateY(180deg)]">
                   <div className="flex min-h-full flex-col justify-center">
                     <h3 className="text-lg font-extrabold">{name}</h3>
 
-                    <p className="mt-4 max-h-[260px] overflow-y-auto text-justify text-xs leading-7 text-white/90 sm:text-sm">
+                    {/* Changed text-justify to text-left for better English readability */}
+                    <p className="mt-4 max-h-[260px] overflow-y-auto text-left text-xs leading-7 text-white/90 sm:text-sm">
                       {backDesc}
                     </p>
                   </div>

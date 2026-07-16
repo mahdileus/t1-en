@@ -4,39 +4,39 @@ import GlassIconGrid from "./GlassIconGrid";
 
 export default function ProgrammingHeader() {
   return (
-    <section className="mt-32 w-full py-10 font-yekan-bakh md:mt-36 md:py-14">
+    <section className="mt-32 w-full py-10 md:mt-36 md:py-14">
       <div className="container">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div className="order-2 lg:order-1">
             <div className="mb-5 inline-flex rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
-              توسعه اختصاصی
+              Custom Development
             </div>
 
-            <h1 className="text-center text-3xl font-extrabold leading-[1.7] text-primary md:text-right md:text-4xl">
-              خدمات برنامه‌نویسی و توسعه وب اختصاصی
+            <h1 className="text-center text-3xl font-extrabold leading-[1.7] text-primary md:text-left md:text-4xl">
+              Professional Programming & Custom Web Development Services
             </h1>
 
-            <div className="mt-5 space-y-4 text-justify text-sm leading-8 text-gray-700 md:text-base md:leading-9">
+            <div className="mt-5 space-y-4 text-left text-sm leading-8 text-gray-700 md:text-base md:leading-9">
               <p>
-                در دنیای دیجیتال امروز، داشتن یک وبسایت یا اپلیکیشن اختصاصی و
-                حرفه‌ای، کلید موفقیت هر کسب‌وکاری است. شرکت تیوان با تمرکز بر
-                طراحی و توسعه وبسایت اختصاصی، خدمات برنامه‌نویسی حرفه‌ای را
-                ارائه می‌دهد که از قالب‌های آماده استفاده نمی‌کنند و کاملاً
-                مطابق نیازهای شما سفارشی‌سازی می‌شوند.
+                In today's digital world, having a professional, custom website or 
+                application is the key to any business's success. At Tivan, we focus on
+                bespoke web design and development, providing professional programming 
+                services that move beyond ready-made templates and are fully 
+                tailored to your unique business needs.
               </p>
 
               <p>
-                تیم ما با بهره‌گیری از فریم‌ورک‌ها و زبان‌های پیشرفته مانند
-                Next.js، PHP، Laravel و MERN Stack، وبسایت‌ها و اپلیکیشن‌هایی
-                سریع، امن و ریسپانسیو تولید می‌کند که تجربه کاربری عالی و طراحی
-                منحصر به فرد دارند.
+                Our team leverages advanced frameworks and languages such as 
+                Next.js, PHP, Laravel, and the MERN Stack to create fast, secure, 
+                and responsive websites and applications that offer an exceptional 
+                user experience and unique design.
               </p>
 
               <p>
-                خدمات برنامه‌نویسی شرکت تیوان شامل طراحی رابط کاربری اختصاصی،
-                توسعه بک‌اند قدرتمند، بهینه‌سازی برای سئو و مقیاس‌پذیری
-                پروژه‌ها است. با انتخاب تیوان، شما صاحب یک راهکار دیجیتال
-                حرفه‌ای، امن و قابل توسعه خواهید شد.
+                Tivan's programming services include custom UI/UX design, powerful 
+                backend development, SEO optimization, and project scalability. 
+                By choosing Tivan, you gain a professional, secure, and scalable 
+                digital solution.
               </p>
             </div>
           </div>

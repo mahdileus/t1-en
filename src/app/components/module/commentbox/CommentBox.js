@@ -9,36 +9,36 @@ import "swiper/css/navigation";
 
 const testimonials = [
   {
-    name: "الهام رضایی",
-    text: "همکاری با تیم تیوان واقعاً یکی از بهترین تجربه‌های کاری من بود. از طراحی رابط کاربری گرفته تا بهینه‌سازی برای موتورهای جستجو، همه چیز دقیق، منظم و حرفه‌ای انجام شد. تیمی با صبر، دانش فنی بالا و دلسوزی کامل برای رشد کسب‌وکار من.",
+    name: "Elham Rezaei",
+    text: "Collaborating with the Tivan team was truly one of my best work experiences. From UI design to SEO optimization, everything was done precisely, orderly, and professionally. A team with patience, high technical knowledge, and complete dedication to my business growth.",
   },
   {
-    name: "مجید صادقی",
-    text: "ما پروژه طراحی فروشگاه آنلاینمون رو به تیوان سپردیم و واقعاً از نتیجه کار شگفت‌زده شدیم. استفاده از لاراول در بک‌اند و طراحی مدرن رابط کاربری باعث شد سایت خیلی سریع و کاربرپسند باشه. ممنون از تیم فوق‌العادتون!",
+    name: "Majid Sadeghi",
+    text: "We entrusted our online store design project to Tivan and were truly amazed by the results. Using Laravel in the backend and a modern UI design made the site very fast and user-friendly. Thanks to your amazing team!",
   },
   {
-    name: "زهرا غلامی",
-    text: "یکی از مهم‌ترین ویژگی‌های تیوان، پشتیبانی بی‌نظیرشه. حتی بعد از اتمام پروژه هم با حوصله پاسخگو بودن و تغییرات مورد نیاز رو انجام دادن. واقعاً حس اعتماد و امنیت به آدم می‌دن.",
+    name: "Zahra Gholami",
+    text: "One of Tivan's most important features is their unparalleled support. Even after the project was completed, they were responsive and patiently implemented the required changes. They truly give you a sense of trust and security.",
   },
   {
-    name: "علی کاظمی",
-    text: "ما برای سئوی سایتمون با تیوان کار کردیم. توی کمتر از دو ماه، توی نتایج گوگل جهش فوق‌العاده‌ای داشتیم. علاوه بر سئو، راهنمایی‌های خوبی در زمینه بازاریابی دیجیتال هم به ما دادن. صد در صد پیشنهادشون می‌کنم.",
+    name: "Ali Kazemi",
+    text: "We worked with Tivan for our site's SEO. In less than two months, we had a fantastic leap in Google results. In addition to SEO, they gave us good guidance in the field of digital marketing. I recommend them 100%.",
   },
   {
-    name: "نرگس حیدری",
-    text: "طراحی UI/UX که تیم تیوان برامون انجام داد واقعاً حرفه‌ای و کاربرمحور بود. باعث شد نرخ تبدیل کاربرانمون به طرز چشمگیری افزایش پیدا کنه. برخورد حرفه‌ای و احترام به زمان مشتری از نقاط قوتشونه.",
+    name: "Narges Heidari",
+    text: "The UI/UX design that the Tivan team did for us was truly professional and user-centric. It caused our conversion rate to increase significantly. Professional behavior and respect for the client's time are their strengths.",
   },
   {
-    name: "رضا عابدی",
-    text: "تیوان برای ما یک وب‌سایت وردپرسی اختصاصی طراحی کرد که کاملاً با نیازهای ما هماهنگ بود. با اینکه پروژه زمان‌بر بود، ولی تیم همیشه با صبوری پاسخگو بود و هر اصلاحی رو سریع انجام می‌داد.",
+    name: "Reza Abedi",
+    text: "Tivan designed a bespoke WordPress website for us that was perfectly aligned with our needs. Although the project was time-consuming, the team was always patiently responsive and implemented every adjustment quickly.",
   },
   {
-    name: "شبنم تقوی",
-    text: "ما طراحی سایت، سئو و شبکه‌های اجتماعی رو یکجا به تیوان سپردیم و واقعاً راضی بودیم. تیمی خلاق، مسئولیت‌پذیر و همیشه در حال یادگیری که هدفشون موفقیت مشتریه.",
+    name: "Shabnam Taghavi",
+    text: "We entrusted website design, SEO, and social media management to Tivan all at once and were truly satisfied. A creative, responsible team that is always learning and aiming for the client's success.",
   },
   {
-    name: "پیمان نجفی",
-    text: "برنامه‌نویسی بک‌اند با نود و فرانت‌اند با ری‌اکت توسط تیم تیوان برامون انجام شد. کیفیت کدنویسی بالا بود و مستندسازی دقیقی هم ارائه دادن. حس کار با یه تیم واقعاً متخصص رو بهمون دادن.",
+    name: "Peyman Najafi",
+    text: "Backend programming with Node and frontend with React were done by the Tivan team for us. The code quality was high and they also provided precise documentation. They gave us the feeling of working with a truly specialized team.",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function CommentBox() {
   return (
     <div
       className="h-[290px] w-full overflow-hidden sm:h-[270px]"
-      aria-label="نظرات مشتریان تیوان"
+      aria-label="Tivan Client Testimonials"
     >
       <Swiper
         direction="vertical"
@@ -73,7 +73,7 @@ export default function CommentBox() {
               />
 
               <blockquote className="flex-1">
-                <p className="line-clamp-4 text-justify text-sm leading-8 text-gray-700 sm:text-base sm:leading-9">
+                <p className="line-clamp-4 text-left text-sm leading-8 text-gray-700 sm:text-base sm:leading-9">
                   {text}
                 </p>
               </blockquote>

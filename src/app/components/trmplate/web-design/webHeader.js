@@ -2,30 +2,32 @@ import Image from "next/image";
 
 export default function WebHeader() {
   return (
-    <section className="mt-36 font-yekan-bakh">
+    <section className="mt-36">
       <div className="container flex flex-col-reverse items-center justify-between gap-10 md:flex-row md:gap-20">
-        <div className="w-full text-justify md:w-1/2">
-          <h1 className="text-center text-3xl font-extrabold leading-[1.7] text-primary md:text-right md:text-4xl">
-            طراحی سایت وردپرس حرفه‌ای
+        <div className="w-full text-left md:w-1/2">
+          <h1 className="text-center text-3xl font-extrabold leading-[1.7] text-primary md:text-left md:text-4xl">
+            Professional WordPress Web Design
           </h1>
 
           <p className="mt-5 text-sm leading-8 text-gray-700 md:text-base md:leading-9">
-            شرکت تیوان با سال‌ها تجربه در حوزه دیجیتال مارکتینگ و طراحی وبسایت،
-            خدمات تخصصی طراحی سایت وردپرس را برای کسب‌وکارهای مختلف ارائه
-            می‌دهد. وردپرس به‌عنوان محبوب‌ترین سیستم مدیریت محتوا در جهان، به
-            شما این امکان را می‌دهد تا بدون محدودیت، یک وبسایت سریع، امن و
-            کاملاً ریسپانسیو داشته باشید. تیم ما با تمرکز بر سئو داخلی و خارجی،
-            طراحی کاربرپسند و بهینه‌سازی سرعت سایت، به شما کمک می‌کند تا در
-            نتایج گوگل رتبه بالاتری بگیرید و مشتریان بیشتری جذب کنید.
+            With years of experience in digital marketing and web development, 
+            Tivan Company provides specialized WordPress design services for 
+            various businesses. As the world's most popular Content Management 
+            System (CMS), WordPress allows you to have a fast, secure, and 
+            fully responsive website without limitations. Our team focuses on 
+            on-page and off-page SEO, user-friendly design, and site speed 
+            optimization to help you achieve higher rankings in Google search 
+            results and attract more customers.
             <br />
             <br />
-            در تیوان ما تنها یک وبسایت ساده تحویل نمی‌دهیم، بلکه بستری برای رشد
-            کسب‌وکار شما ایجاد می‌کنیم. از طراحی فروشگاه اینترنتی گرفته تا سایت
-            شرکتی و آموزشی، تمامی پروژه‌ها به‌صورت اختصاصی و مطابق با نیازهای
-            شما پیاده‌سازی می‌شوند. پشتیبانی حرفه‌ای، آموزش کار با پنل مدیریت
-            وردپرس و ارائه راهکارهای بهینه‌سازی تجربه کاربری (UX) از دیگر خدمات
-            ماست. اگر به دنبال یک سایت زیبا، سریع و سئو شده هستید، طراحی سایت
-            وردپرس توسط تیوان بهترین انتخاب برای شماست.
+            At Tivan, we don’t just deliver a simple website; we create a platform 
+            for your business growth. From e-commerce stores to corporate and 
+            educational sites, all projects are implemented uniquely according 
+            to your specific requirements. Professional support, training on 
+            how to use the WordPress admin panel, and UX optimization solutions 
+            are among our other services. If you are looking for a beautiful, 
+            fast, and SEO-optimized website, WordPress design by Tivan is your 
+            best choice.
           </p>
         </div>
 
@@ -35,7 +37,7 @@ export default function WebHeader() {
             src="/images/wordpress.png"
             width={500}
             height={500}
-            alt="طراحی سایت وردپرس حرفه‌ای"
+            alt="Professional WordPress Web Design"
             priority
           />
         </div>

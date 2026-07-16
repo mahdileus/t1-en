@@ -8,70 +8,69 @@ import Portfolio from "../components/trmplate/seo/Portfolio";
 import FAQAccordion from "../components/module/shared/FAQAccordion";
 
 export const metadata = {
-  title: "خدمات سئو و بهینه‌سازی سایت | شرکت تیوان",
+  title: "SEO Services & Website Optimization | Tivan Company",
   description:
-    "افزایش رتبه سایت در گوگل با خدمات سئو تیوان: آنالیز تخصصی، بهینه‌سازی فنی، لینک‌سازی، تولید محتوا و افزایش ورودی ارگانیک.",
+    "Improve your Google rankings with Tivan's SEO services: expert analysis, technical optimization, link building, content creation, and organic traffic growth.",
   keywords: [
-    "سئو",
-    "خدمات سئو",
-    "بهینه سازی سایت",
-    "افزایش رتبه گوگل",
-    "لینک سازی",
-    "آنالیز سئو",
-    "سئو داخلی",
-    "سئو خارجی",
-    "تولید محتوا سئو شده",
-    "تیوان"
+    "SEO",
+    "SEO services",
+    "website optimization",
+    "Google ranking improvement",
+    "link building",
+    "SEO analysis",
+    "on-page SEO",
+    "off-page SEO",
+    "SEO content creation",
+    "Tivan"
   ],
 };
+
 const faqs = [
   {
-    question: "سئو چیست و چرا برای کسب‌وکار من مهم است",
+    question: "What is SEO and why is it important for my business?",
     answer:
-      "سئو یا بهینه‌سازی سایت برای موتورهای جستجو باعث افزایش دیده شدن سایت شما در گوگل و جذب مشتری هدفمند می‌شود.",
+      "SEO or Search Engine Optimization increases your website's visibility on Google and helps you attract targeted customers.",
   },
   {
-    question: "چقدر طول می‌کشد تا نتیجه سئو را ببینم؟",
+    question: "How long does it take to see SEO results?",
     answer:
-      "بسته به رقابت کلمات کلیدی، معمولاً بین ۳ تا ۶ ماه نتایج ملموس قابل مشاهده است.",
+      "Depending on keyword competition, tangible results are usually visible within 3 to 6 months.",
   },
   {
-    question: "آیا سئو فقط برای سایت‌های فروشگاهی مفید است؟",
+    question: "Is SEO only useful for e-commerce websites?",
     answer:
-      "نه، سئو برای هر نوع سایت، از جمله خدماتی، آموزشی و خبری، باعث افزایش بازدید و جذب مشتری می‌شود.",
+      "No, SEO benefits any type of website, including service-based, educational, and news sites, by increasing traffic and customer acquisition.",
   },
   {
-    question: "کلمات کلیدی چگونه انتخاب می‌شوند؟",
+    question: "How are keywords selected?",
     answer:
-      "با تحلیل بازار و رقبا، کلمات کلیدی مرتبط با محصول یا خدمات شما انتخاب شده تا بیشترین بازده را داشته باشند.",
+      "Keywords relevant to your products or services are selected by analyzing the market and competitors to ensure maximum ROI.",
   },
   {
-    question: "آیا محتوا تاثیر زیادی روی سئو دارد؟",
+    question: "Does content have a significant impact on SEO?",
     answer:
-      "بله، محتوای باکیفیت و مرتبط باعث افزایش رتبه سایت در گوگل و جلب اعتماد کاربران می‌شود.",
+      "Yes, high-quality, relevant content improves your search engine rankings and builds user trust.",
   },
   {
-    question: "سئو تکنیکال چیست و چرا مهم است؟",
+    question: "What is technical SEO and why is it important?",
     answer:
-      "سئو تکنیکال شامل سرعت سایت، ساختار لینک‌ها، نقشه سایت و موبایل فرندلی بودن است که موتورهای جستجو آن را بررسی می‌کنند.",
+      "Technical SEO covers site speed, URL structure, sitemaps, and mobile-friendliness, all of which search engines use to evaluate your site.",
   },
   {
-    question: "آیا لینک‌سازی هنوز موثر است؟",
+    question: "Is link building still effective?",
     answer:
-      "بله، لینک‌های با کیفیت و طبیعی از سایت‌های معتبر به بهبود رتبه سایت شما کمک می‌کنند.",
+      "Yes, high-quality, natural links from reputable websites help improve your search engine rankings.",
   },
 ];
 
-
-
-
-export default async function page() {
-  const projects = await ProjectModel.find({ category: "سئو" })
+export default async function Page() {
+  // به‌روزرسانی دسته‌بندی به مقدار انگلیسی که در دیتابیس تنظیم شده است
+  const projects = await ProjectModel.find({ category: "SEO" })
     .sort({ createdAt: -1 })
     .limit(8);
 
   return (
-    <>
+    <div className="overflow-x-hidden">
       <Shape />
       <Navbar />
       <SeoHeader />
@@ -79,14 +78,12 @@ export default async function page() {
       <Portfolio projects={JSON.parse(JSON.stringify(projects))} />
       <FAQAccordion
         faqs={faqs}
-        title="سوالات متداول سئو"
+        title="Frequently Asked SEO Questions"
         badge="FAQ"
         image="/images/FAQ.png"
-        imageAlt="سوالات متداول خدمات سئو"
+        imageAlt="Frequently Asked Questions about SEO Services"
       />
-
-
       <Footer />
-    </>
+    </div>
   )
 }

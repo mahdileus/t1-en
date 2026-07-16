@@ -8,8 +8,8 @@ export default function ScrollTopButton() {
       <button
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-        className="cursor-pointer rounded-l-full bg-third p-5 text-white transition-colors hover:bg-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-third focus-visible:ring-offset-2"
-        aria-label="بازگشت به بالای صفحه"
+        className="cursor-pointer rounded-r-full bg-third p-5 text-white transition-colors hover:bg-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-third focus-visible:ring-offset-2"
+        aria-label="Back to top of page"
       >
         <IoIosArrowUp size={20} aria-hidden="true" />
       </button>

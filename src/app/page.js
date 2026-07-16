@@ -27,7 +27,7 @@ export default async function Home() {
   const footerPosts = serializedPosts.slice(0, 4);
 
   return (
-    <div>
+    <div className="overflow-x-hidden">
       <Shape />
       <Navbar />
       <HeroSection />

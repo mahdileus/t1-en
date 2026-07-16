@@ -1,46 +1,46 @@
 import "./globals.css";
 
 export const metadata = {
-title: "آرین تجارت تیوان | طراحی سایت اختصاصی، برنامه‌نویسی و سئو حرفه‌ای",
-description: "شرکت آرین تجارت تیوان ارائه‌دهنده خدمات طراحی سایت اختصاصی، برنامه‌نویسی حرفه‌ای، سئو و دیجیتال مارکتینگ در ایران و خارج از کشور.",
+  title: "Arian Tejarat Tivan | Custom Web Design, Development & SEO",
+  description:
+    "Arian Tejarat Tivan provides custom web design, professional development, SEO, and digital marketing services in Iran and worldwide.",
   keywords: [
-    "تیوان",
-    "طراحی سایت",
-    "برنامه نویسی وب",
-    "طراحی وبسایت وردپرس",
-    "خدمات سئو",
-    "افزایش رتبه گوگل",
-    "دیجیتال مارکتینگ",
-    "تبلیغات آنلاین",
+    "Tivan",
+    "web design",
+    "web development",
+    "WordPress website design",
+    "SEO services",
+    "Google ranking improvement",
+    "digital marketing",
+    "online advertising",
     "Laravel",
     "Next.js",
     "React",
-    "Node.js"
+    "Node.js",
   ],
   openGraph: {
-    title: "تیوان | طراحی سایت، سئو و دیجیتال مارکتینگ",
+    title: "Tivan | Web Design, SEO & Digital Marketing",
     description:
-      "طراحی سایت اختصاصی، برنامه نویسی حرفه‌ای، خدمات سئو و دیجیتال مارکتینگ با تیوان. همراه کسب‌وکارها در ایران و خارج از کشور برای رشد فروش و برندینگ.",
+      "Grow your sales and strengthen your brand with Tivan's custom web design, professional development, SEO, and digital marketing services.",
     url: "https://t1w.ir",
-    siteName: "t1w",
-    locale: "fa_IR",
+    siteName: "Tivan",
+    locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "تیوان | خدمات طراحی سایت و سئو",
+    title: "Tivan | Web Design & SEO Services",
     description:
-      "طراحی وبسایت اختصاصی، سئو حرفه‌ای و تبلیغات دیجیتال با تیوان.",
+      "Custom website development, professional SEO, and digital advertising services by Tivan.",
   },
 };
-export const dynamic = 'force-dynamic';
+
+export const dynamic = "force-dynamic";
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="fa" dir='rtl'>
-      <body>
-        {children}
-      </body>
+    <html lang="en" dir="ltr">
+      <body>{children}</body>
     </html>
   );
 }

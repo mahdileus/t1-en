@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { HiOutlineArrowLongLeft } from "react-icons/hi2";
+import { HiOutlineArrowLongRight } from "react-icons/hi2";
 
 export default function Services() {
     const services = [
         {
-            title: "طراحی وب‌سایت اختصاصی",
-            link:"/web-design",
-            desc:"طراحی سایت‌های کاملاً اختصاصی با وردپرس که کاملا حرفه‌ای سفارشی‌سازی شده‌اند. سایت‌های ما ریسپانسیو، بهینه برای موتورهای جستجو و با تجربه کاربری بالا هستند تا کسب‌وکار شما را به بهترین شکل آنلاین معرفی کنند.",
+            title: "Bespoke Web Design",
+            link: "/web-design",
+            desc: "Designing fully custom, professional websites with WordPress. Our sites are responsive, SEO-optimized, and focus on delivering a high-quality user experience to represent your business effectively.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="37.438" height="39.173"
                 viewBox="0 0 37.438 39.173">
                 <g id="shopping-cart-svgrepo-com" transform="translate(-1.25 -1.25)">
@@ -26,10 +26,9 @@ export default function Services() {
             </svg>,
         },
         {
-            title: " برنامه‌نویسی حرفه‌ای",
-            link:"/programming",
-            desc: " توسعه برنامه‌های تحت وب و اپلیکیشن‌های مدرن با زبان‌های PHP، Laravel، React و Node.js. کدنویسی ما مقیاس‌پذیر، بهینه و مطابق با استانداردهای روز است تا پروژه شما پایدار، امن و قابل توسعه باقی بماند.",
-            icon: <svg xmlns="http://www.w3.org/2000/svg" width="30.439" height="40.585"
+            title: "Professional Programming",
+            link: "/programming",
+            desc: "Developing modern web apps using PHP, Laravel, React, and Node.js. Our code is scalable, optimized, and adheres to current industry standards to ensure your project remains stable, secure, and future-proof.", icon: <svg xmlns="http://www.w3.org/2000/svg" width="30.439" height="40.585"
                 viewBox="0 0 30.439 40.585">
                 <g id="mouse-svgrepo-com" transform="translate(-4.5 -2)">
                     <path id="Path_2066" data-name="Path 2066"
@@ -42,10 +41,9 @@ export default function Services() {
             </svg>
         },
         {
-            title: "سئو (SEO)",
-            link:"/seo",
-            desc: "ارائه خدمات کامل سئو شامل تحلیل کلمات کلیدی، بهینه‌سازی ساختار سایت و محتوا، افزایش سرعت بارگذاری و بهبود رتبه در گوگل تا کسب‌وکار شما در نتایج جستجو بیشتر دیده شود و ترافیک هدفمند جذب کند.",
-            icon: <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+            title: "SEO Services",
+            link: "/seo",
+            desc: "Comprehensive SEO services including keyword analysis, site architecture optimization, content refinement, and page speed improvement to ensure your business ranks higher and attracts targeted traffic.", icon: <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
                 <g id="code-circle-svgrepo-com" transform="translate(-2 -2)">
                     <path id="Path_2062" data-name="Path 2062"
                         d="M22,42A20,20,0,1,0,2,22,20,20,0,0,0,22,42Z" fill="#ff9436" opacity="0.4" />
@@ -62,10 +60,9 @@ export default function Services() {
             </svg>
         },
         {
-            title: "رشد فروش و تبلیغات دیجیتال",
-            link:"/seo",
-            desc:"اجرای کمپین‌های تبلیغاتی حرفه‌ای در گوگل و شبکه‌های اجتماعی با هدف افزایش فروش و آگاهی برند. با تحلیل دقیق بازار و هدف‌گذاری هوشمند، بودجه تبلیغات شما به بهترین شکل مصرف شده و نتایج قابل اندازه‌گیری ارائه می‌شود.",
-            icon: <svg xmlns="http://www.w3.org/2000/svg" width="39.004" height="39.004"
+            title: "Sales Growth & Digital Ads",
+            link: "/seo",
+            desc: "Executing professional ad campaigns on Google and social media to drive sales and brand awareness. Through precise market analysis and smart targeting, we ensure your ad budget is used effectively with measurable results.", icon: <svg xmlns="http://www.w3.org/2000/svg" width="39.004" height="39.004"
                 viewBox="0 0 39.004 39.004">
                 <g id="presention-chart-svgrepo-com" transform="translate(-1.25 -1.25)">
                     <path id="Path_2068" data-name="Path 2068"
@@ -86,8 +83,8 @@ export default function Services() {
     ]
     return (
         <div className="mt-140 md:mt-80 container">
-        {/* header */}
-            <div className="container flex items-center gap-5" style={{padding:0}}>
+            {/* header */}
+            <div className="container flex items-center gap-5" style={{ padding: 0 }}>
                 <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="172.565"
@@ -117,19 +114,19 @@ export default function Services() {
                     </g>
                 </svg>
                 {/* این کانتینر در وسط صفحه و همه چی داخلشه */}
-                <div className="container mx-auto flex items-center justify-between z-10 py-4" style={{padding:0}}>
+                <div className="container mx-auto flex items-center justify-between z-10 py-4" style={{ padding: 0 }}>
                     <span className=" font-yekan-bakh text-third text-2xl font-medium">
-                        خدمات تیوان  <span className="text-black font-light text-xl hidden md:inline-block">|</span>
-                        <span className="text-gray-600 text-base px-2 hidden md:inline-block">خدماتی که مارا با دیگران متمایز میکند</span>
+                         Tivan Services   <span className="text-black font-light text-xl hidden md:inline-block">|</span>
+                        <span className="text-gray-600 text-base px-2 hidden md:inline-block"> Services that distinguish us</span>
                     </span>
 
                     <Link
                         href="/web-design"
                         className="flex group justify-between items-center py-2 px-2 hover:bg-gray-100 transition-all bg-[#f8f9fb] rounded-full gap-6"
                     >
-                        <p className="font-yekan-bakh text-lg">شروع کنید</p>
+                        <p className="font-yekan-bakh text-lg"> Get Started</p>
                         <span className="w-8 h-8 relative bg-secondery rounded-full">
-                            <HiOutlineArrowLongLeft
+                            <HiOutlineArrowLongRight
                                 size={40}
                                 className="absolute group-hover:-translate-x-2 transition-all -top-1 bottom-0 -right-4 left-0 z-50"
                             />
@@ -146,7 +143,7 @@ export default function Services() {
                             <div key={index} className="border hover:border-[#ffcda6] hover:-translate-y-12 transition-all border-gray-100 relative  px-8 pt-18 pb-8 rounded-4xl my-4 h-[350px]">
                                 <span className="absolute -top-12 right-1/3 transition-all bg-[#fff3f0] p-8 rounded-full">{item.icon}</span>
                                 <Link href={item.link}>
-                                <h3 className=" font-yekan-bakh text-center font-medium text-lg mt-2 text-primary">{item.title}</h3>
+                                    <h3 className=" font-yekan-bakh text-center font-medium text-lg mt-2 text-primary">{item.title}</h3>
                                 </Link>
 
                                 <p className="text-gray-600 p-4 text-sm rounded-3xl bg-gray-100 mt-4 font-yekan-bakh text-justify">{item.desc}</p>

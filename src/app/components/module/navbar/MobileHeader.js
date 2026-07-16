@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
-import { CiMenuFries, CiUser, } from "react-icons/ci";
+import { CiMenuFries } from "react-icons/ci";
 import { IoMdClose } from "react-icons/io";
 import { PiTelegramLogo, PiInstagramLogo, PiYoutubeLogo } from "react-icons/pi";
 import MobileNav from "./MobileNav";
@@ -32,19 +32,14 @@ export default function MobileHeader({ isLogin }) {
                 ></div>
             )}
 
-            <nav className="block lg:hidden container mt-3 py-5 pr-3 pl-1 mx-auto bg-[#f5f5f53d] backdrop-blur-2xl rounded-xl sticky top-3 shadow-md z-[9999]">
+            <nav className="block lg:hidden container mt-3 py-5 pl-3 pr-1 mx-auto bg-[#f5f5f53d] backdrop-blur-2xl rounded-xl sticky top-3 shadow-md z-[9999]">
                 <div className="px-1.5 flex flex-wrap items-center justify-between mx-auto">
                     <button className="p-2" onClick={toggleMobileMenu} type="button">
                         <CiMenuFries className="text-2xl text-primary" />
                     </button>
 
                     <div className="flex items-center justify-center gap-3">
-                        <div className="text-white font-yekan-bakh">
-                            <span className="block font-bold font-Yekan-Bakh">آرین تجارت</span>
-                            <span className="block font-bold text-center">تیوان</span>
-                        </div>
-
-                        <Link href="/" >
+                        <Link href="/">
                             <svg xmlns="http://www.w3.org/2000/svg" width="52.25" height="59.312" viewBox="0 0 52.25 59.312">
                                 <g id="logo" transform="translate(-742.691 -73.077)">
                                     <path id="Path_1894" data-name="Path 1894"
@@ -56,19 +51,24 @@ export default function MobileHeader({ isLogin }) {
                                 </g>
                             </svg>
                         </Link>
-
+                        <div className="text-white">
+                            <span className="block font-bold">Arian Tejarat</span>
+                            <span className="block font-bold text-center">Tivan</span>
+                        </div>
                     </div>
-
                 </div>
             </nav>
 
             {/* Mobile Menu Boxed */}
             <div
-                className={`fixed top-6 right-0 bottom-6 w-[65%] bg-gray-100/90 backdrop-blur-2xl shadow-xl transform transition-transform duration-300 ease-in-out rounded-2xl overflow-hidden ${isMobileMenuOpen ? "translate-x-0 right-6" : "translate-x-full"
+                className={`fixed top-6 left-0 bottom-6 w-[65%] bg-gray-100/90 backdrop-blur-2xl shadow-xl transform transition-transform duration-300 ease-in-out rounded-2xl overflow-hidden ${isMobileMenuOpen ? "translate-x-0 left-6" : "-translate-x-full"
                     } z-[9999] flex flex-col justify-between lg:hidden`}
             >
                 {/* Header */}
                 <div className="flex items-center justify-between p-4 border-b border-gray-300">
+                    <button onClick={toggleMobileMenu} className="text-secondery hover:text-red-500">
+                        <IoMdClose className="text-2xl text-red-500" />
+                    </button>
                     <div>
                         <svg xmlns="http://www.w3.org/2000/svg" width="40.25" height="40.312" viewBox="0 0 52.25 59.312">
                             <g id="logo" transform="translate(-742.691 -73.077)">
@@ -78,16 +78,13 @@ export default function MobileHeader({ isLogin }) {
                                 <path id="Path_1895" data-name="Path 1895"
                                     d="M3975.384,189.645v10.708h9.569v28.4h17.239V180h-13.974s-.946,4.758-4.154,7.169S3975.384,189.645,3975.384,189.645Z"
                                     transform="translate(-3207.251 -96.367)" fill="#ff9436" />
-                            </g>
+                                </g>
                         </svg>
                     </div>
-                    <button onClick={toggleMobileMenu} className="text-secondery hover:text-red-500">
-                        <IoMdClose className="text-2xl text-red-500" />
-                    </button>
                 </div>
 
                 {/* Main Content */}
-                <div className="flex-1 overflow-y-auto p-4 ">
+                <div className="flex-1 overflow-y-auto p-4">
                     <MobileNav onClick={() => setIsMobileMenuOpen(false)} />
                 </div>
 

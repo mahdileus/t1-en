@@ -1,58 +1,58 @@
 "use client"
 import React from 'react'
-
-
-
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-
 const links = [
     {
-        name: "صفحه اصلی",
+        name: "Home",
         path: "/",
     },
     {
-        name: " سئو",
+        name: "SEO",
         path: "/seo",
     },
     {
-        name: " طراحی وبسایت",
+        name: "Web Design",
         path: "/web-design",
     },
     {
-        name: " برنامه نویسی",
+        name: "Programming",
         path: "/programing",
     },
     {
-        name: "نمونه کار ها",
+        name: "Portfolio",
         path: "/portfolios",
     },
     {
-        name: "مقالات",
+        name: "Articles",
         path: "/articles",
     },
     {
-        name: "درباره ما",
+        name: "About Us",
         path: "/about-us",
     },
     {
-        name: "تماس باما",
+        name: "Contact Us",
         path: "/contact-us",
     }
 ];
 
-
-
 function MobileNav() {
     const pathName = usePathname()
     return (
-        <nav className='flex flex-col font-yekan-bakh items-start gap-y-5 text-primary text-base font-dana pt-4'>
+        <nav className='flex flex-col items-start gap-y-5 text-primary text-base pt-4'>
             {links.map((link, index) => {
-                return <Link href={link.path} key={index} className={`${link.path === pathName && "text-secondery"
-                    } font-medium hover:text-secondery transition-all`}>
-                    {link.name}
-                </Link>
+                return (
+                    <Link 
+                        href={link.path} 
+                        key={index} 
+                        className={`${link.path === pathName && "text-secondery"
+                        } font-medium hover:text-secondery transition-all`}
+                    >
+                        {link.name}
+                    </Link>
+                )
             })}
         </nav>
     )
