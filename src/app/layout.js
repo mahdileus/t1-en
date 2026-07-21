@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Arian Tejarat Tivan | Custom Web Design, Development & SEO",
+  title: "Tivan Web Design | Custom Web Design, Development & SEO",
   description:
-    "Arian Tejarat Tivan provides custom web design, professional development, SEO, and digital marketing services in Iran and worldwide.",
+    "Tivan Web Design Tivan provides custom web design, professional development, SEO, and digital marketing services in Iran and worldwide.",
   keywords: [
     "Tivan",
     "web design",

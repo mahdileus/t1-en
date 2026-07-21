@@ -52,8 +52,8 @@ export default function MobileHeader({ isLogin }) {
                             </svg>
                         </Link>
                         <div className="text-white">
-                            <span className="block font-bold">Arian Tejarat</span>
-                            <span className="block font-bold text-center">Tivan</span>
+                            <span className="block font-bold">Tivan Web </span>
+                            <span className="block font-bold text-center">Designt</span>
                         </div>
                     </div>
                 </div>

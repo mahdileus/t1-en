@@ -29,7 +29,7 @@ export default function HeroSection() {
                         </div>
                     </div>
                 </div>
-                <div className="w-[100%] md:w-[50%] select-none rotate-x-180 rotate-z-[100] ">
+                <div className="w-[100%] md:w-[50%] select-none rotate-x-180 rotate-z-[180deg] ">
                     <img src="/images/Group-237.png" alt="Hero Illustration" />
                 </div>
             </div>
@@ -43,7 +43,7 @@ export default function HeroSection() {
                 </div>
                 <div className="flex flex-col items-center justify-center mt-4 md:mt-0">
                     <h4 className="text-3xl md:text-5xl font-bold text-secondery">T1</h4>
-                    <h4 className="text-white text-base md:text-lg font-bold">Arian Tejarat Tivan</h4>
+                    <h4 className="text-white text-base md:text-lg font-bold">Tivan Web Design</h4>
                 </div>
             </div>
         </>

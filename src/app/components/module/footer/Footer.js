@@ -184,7 +184,7 @@ export default function Footer({ posts = [] }) {
       <div className="container flex w-full items-center p-0">
         <div className="mt-8 flex w-full items-center justify-between rounded-l-full bg-secondery p-5 text-sm text-white md:text-base">
           <p>© All rights reserved for Tivan.</p>
-          <p className="hidden md:inline-block">Arian Tejarat Tivan Company</p>
+          <p className="hidden md:inline-block">Tivan Web Design</p>
         </div>
 
         <ScrollTopButton />

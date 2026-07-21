@@ -19,8 +19,8 @@ export default function Navbar() {
             </svg>
           </div>
           <div className="text-primary">
-            <span className="block font-bold">Arian Tejarat</span>
-            <span className="block font-bold">Tivan</span>
+            <span className="block font-bold">Tivan Web  </span>
+            <span className="block font-bold">Design</span>
           </div>
           <div className="lg:pl-2 xl:pl-8">
             <Nav />
